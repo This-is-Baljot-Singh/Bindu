@@ -59,6 +59,23 @@ uv run examples/premium_advisor.py
 
 This powerful feature allows you to monetize your agents natively!
 
+## Spotlight: ZK-Policy Agent
+
+The `zk_policy_agent.py` demonstrates how to implement specialized security workflows within Bindu. It simulates a Zero-Knowledge Proof (ZKP) workflow where the agent verifies data compliance without revealing the sensitive data itself.
+
+**To run it:**
+
+```Bash
+uv run examples/zk_policy_agent.py
+```
+
+**Key Concepts:**
+* **Policy Verification:** The agent inspects content for forbidden terms (e.g., "TOP SECRET").
+* **Zero-Knowledge Simulation:** Instead of just saying "Safe", it generates a cryptographic proof (mock) attesting to the safety without leaking the data.
+* **Custom Skills:** Uses the `zk-policy` skill definition for capability discovery.
+
+This is ideal for building agents that need to prove they followed a rule without revealing private inputs.
+
 ## Testing Your Agents
 
 You can interact with your agents using `curl` or any HTTP client.
